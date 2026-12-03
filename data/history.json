@@ -101,6 +101,12 @@
       "is_healthy": false,
       "latency_ms": 10089.24,
       "status_code": null
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": false,
+      "latency_ms": 10026.88,
+      "status_code": null
     }
   ],
   "open-library": [
@@ -204,6 +210,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 662.57,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 493.44,
       "status_code": 200
     }
   ],
@@ -309,6 +321,12 @@
       "is_healthy": true,
       "latency_ms": 332.21,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 183.89,
+      "status_code": 200
     }
   ],
   "github-zen": [
@@ -412,6 +430,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 205.28,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 170.43,
       "status_code": 200
     }
   ],
@@ -517,6 +541,12 @@
       "is_healthy": true,
       "latency_ms": 37.13,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 22.52,
+      "status_code": 200
     }
   ],
   "httpbin": [
@@ -620,6 +650,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 16.61,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 23.62,
       "status_code": 200
     }
   ],
@@ -725,6 +761,12 @@
       "is_healthy": true,
       "latency_ms": 324.98,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 706.87,
+      "status_code": 200
     }
   ],
   "open-trivia": [
@@ -828,6 +870,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 95.57,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 169.75,
       "status_code": 200
     }
   ],
@@ -933,6 +981,12 @@
       "is_healthy": true,
       "latency_ms": 159.9,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 65.91,
+      "status_code": 200
     }
   ],
   "rick-and-morty": [
@@ -1036,6 +1090,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 278.79,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 130.32,
       "status_code": 200
     }
   ],
@@ -1141,6 +1201,12 @@
       "is_healthy": false,
       "latency_ms": 35.77,
       "status_code": 451
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": false,
+      "latency_ms": 105.38,
+      "status_code": 451
     }
   ],
   "coingecko-public": [
@@ -1244,6 +1310,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 67.65,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 73.36,
       "status_code": 200
     }
   ],
@@ -1349,6 +1421,12 @@
       "is_healthy": true,
       "latency_ms": 410.04,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 226.05,
+      "status_code": 200
     }
   ],
   "open-food-facts": [
@@ -1452,6 +1530,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 483.48,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 484.79,
       "status_code": 200
     }
   ],
@@ -1557,6 +1641,12 @@
       "is_healthy": true,
       "latency_ms": 21.49,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 39.5,
+      "status_code": 200
     }
   ],
   "nominatim": [
@@ -1660,6 +1750,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 14.98,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 839.57,
       "status_code": 200
     }
   ],
@@ -1765,6 +1861,12 @@
       "is_healthy": true,
       "latency_ms": 68.06,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 75.2,
+      "status_code": 200
     }
   ],
   "data-gov-catalog": [
@@ -1868,6 +1970,12 @@
       "date": "2026-12-01",
       "is_healthy": false,
       "latency_ms": 205.91,
+      "status_code": 404
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": false,
+      "latency_ms": 197.9,
       "status_code": 404
     }
   ],
@@ -1973,6 +2081,12 @@
       "is_healthy": true,
       "latency_ms": 66.57,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 33.93,
+      "status_code": 200
     }
   ],
   "disease-sh": [
@@ -2076,6 +2190,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 150.84,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 167.77,
       "status_code": 200
     }
   ],
@@ -2181,6 +2301,12 @@
       "is_healthy": true,
       "latency_ms": 884.7,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 921.9,
+      "status_code": 200
     }
   ],
   "nasa-apod": [
@@ -2284,6 +2410,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 703.67,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 682.75,
       "status_code": 200
     }
   ],
@@ -2389,6 +2521,12 @@
       "is_healthy": false,
       "latency_ms": 10044.79,
       "status_code": null
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": false,
+      "latency_ms": 10016.57,
+      "status_code": null
     }
   ],
   "usgs-earthquakes": [
@@ -2492,6 +2630,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 26.4,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 32.0,
       "status_code": 200
     }
   ],
@@ -2597,6 +2741,12 @@
       "is_healthy": true,
       "latency_ms": 64.06,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 52.19,
+      "status_code": 200
     }
   ],
   "wttr-in": [
@@ -2701,6 +2851,12 @@
       "is_healthy": false,
       "latency_ms": 451.16,
       "status_code": 500
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 607.64,
+      "status_code": 200
     }
   ],
   "bible-api": [
@@ -2805,6 +2961,12 @@
       "is_healthy": true,
       "latency_ms": 76.99,
       "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 67.62,
+      "status_code": 200
     }
   ],
   "ipify": [
@@ -2908,6 +3070,12 @@
       "date": "2026-12-01",
       "is_healthy": true,
       "latency_ms": 44.02,
+      "status_code": 200
+    },
+    {
+      "date": "2026-12-03",
+      "is_healthy": true,
+      "latency_ms": 40.66,
       "status_code": 200
     }
   ]
