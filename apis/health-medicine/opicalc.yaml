@@ -1,0 +1,20 @@
+id: opicalc
+name: OpiCalc Clinical & Drug API
+description: Clinical calculator computations, drug reference searches and interaction checks for healthcare software.
+category: Health & Medicine
+homepage: https://www.opicalc.com/
+documentation: https://www.opicalc.com/developers/docs
+auth: api_key
+https: true
+cors: true
+endpoints:
+  - name: Public health check
+    path: https://www.opicalc.com/api/v1/health
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - clinical
+  - medicine
+  - pharmaceuticals
+rate_limit: Developer sandbox 1,000 successful requests per month and 10 requests per minute; clinical endpoints require an API key or bearer token.
