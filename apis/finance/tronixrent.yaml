@@ -1,0 +1,22 @@
+id: tronixrent
+name: TronixRent TRON Resource Quotes
+description: Compares estimated TRX burn with provider-specific Energy and Bandwidth rental quotes for USDT transfers on TRON.
+category: Finance & Economics
+homepage: https://tronix.rent/
+documentation: https://tronix.rent/tron-energy-api
+auth: none
+https: true
+cors: false
+endpoints:
+  - name: Public resource cost dashboard
+    path: https://tronix.rent/v1/dashboard
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - blockchain
+  - tron
+  - usdt
+  - transaction-fees
+license: Provider terms
+rate_limit: Unspecified
