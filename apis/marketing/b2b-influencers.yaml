@@ -1,0 +1,21 @@
+id: b2b-influencers
+name: B2B Influencers
+description: Find topics covered by B2B creators and see the creator count and directory URL for each topic.
+category: Marketing
+homepage: https://b2binfluencer.marketing/
+documentation: https://b2binfluencer.marketing/for-agents/
+auth: none
+https: true
+cors: true
+endpoints:
+  - name: List topics
+    path: https://b2binfluencer.marketing/api/topics
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - marketing
+  - creators
+  - sponsorships
+license: Unspecified
+rate_limit: Unspecified
