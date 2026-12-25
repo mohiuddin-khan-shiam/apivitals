@@ -1,0 +1,21 @@
+id: bitpont-bridge
+name: Bitpont Bridge Networks
+description: Lists networks supported by bridge providers and indicates when provider coverage is partial.
+category: Finance & Economics
+homepage: https://www.bitpont.com/bridge/
+documentation: https://www.bitpont.com/developers/api-reference/
+auth: none
+https: true
+cors: true
+endpoints:
+  - name: Bridge Networks
+    path: https://www.bitpont.com/api/v1/read/bridge.networks
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - crypto
+  - cross-chain
+  - networks
+license: Custom Free Tier
+rate_limit: 30 request units per minute per IP, subject to shared limits
