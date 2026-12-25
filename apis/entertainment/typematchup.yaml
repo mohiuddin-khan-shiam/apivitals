@@ -1,0 +1,21 @@
+id: typematchup
+name: TypeMatchup
+description: Search Pokémon by name or type to retrieve their types, generation, and reference page.
+category: Entertainment & Media
+homepage: https://www.typematchup.org/
+documentation: https://www.typematchup.org/openapi.json
+auth: none
+https: true
+cors: false
+endpoints:
+  - name: Look up Garchomp
+    path: https://www.typematchup.org/api/agent/search?q=garchomp
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - pokemon
+  - gaming
+  - type-matchups
+license: MIT
+rate_limit: Unspecified
