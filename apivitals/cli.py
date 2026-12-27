@@ -332,8 +332,17 @@ def export_command(fmt: str, apis_dir: str, output_dir: str) -> None:
 @click.option("--apis-dir", default="apis", help="Directory containing API YAML files.")
 @click.option("--data-dir", default="data", help="Directory for storing datasets.")
 @click.option("--site-dir", default="site", help="Directory for static website build.")
+@click.option("--status-file", default="STATUS.md", help="Path to output STATUS.md file.")
+@click.option("--readme-file", default="README.md", help="Path to README.md with stats markers.")
 @click.option("--skip-probes", is_flag=True, help="Skip network probes (offline mode for testing).")
-def update_command(apis_dir: str, data_dir: str, site_dir: str, skip_probes: bool) -> None:
+def update_command(
+    apis_dir: str,
+    data_dir: str,
+    site_dir: str,
+    status_file: str,
+    readme_file: str,
+    skip_probes: bool,
+) -> None:
     """Full automated maintenance pipeline: probe, export datasets, update status, and rebuild site."""
     console.print("[bold cyan]Starting ApiVitals automated pipeline...[/bold cyan]")
 
@@ -391,12 +400,12 @@ def update_command(apis_dir: str, data_dir: str, site_dir: str, skip_probes: boo
     console.print("[green]Exported catalog.json, status.json, catalog.csv, and catalog.db.[/green]")
 
     # 5. Write STATUS.md
-    write_status_file(summary, path="STATUS.md")
-    console.print("[green]Updated STATUS.md with live table.[/green]")
+    write_status_file(summary, path=status_file)
+    console.print(f"[green]Updated {status_file} with live table.[/green]")
 
     # 6. Update README stats markers
-    if update_readme_stats(summary, readme_path="README.md"):
-        console.print("[green]Updated README.md dynamic stats markers.[/green]")
+    if update_readme_stats(summary, readme_path=readme_file):
+        console.print(f"[green]Updated {readme_file} dynamic stats markers.[/green]")
 
     # 7. Build static website
     build_site(catalog, summary, output_dir=site_dir, assets_dir="assets", data_dir=data_dir)

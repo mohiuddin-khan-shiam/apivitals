@@ -45,6 +45,9 @@ def test_cli_search_not_found() -> None:
 
 def test_cli_update_skip_probes(tmp_path: Path) -> None:
     runner = CliRunner()
+    status_out = tmp_path / "STATUS.md"
+    readme_out = tmp_path / "README.md"
+    readme_out.write_text("<!-- STATS:START -->\nold\n<!-- STATS:END -->\n", encoding="utf-8")
     result = runner.invoke(
         cli,
         [
@@ -55,6 +58,10 @@ def test_cli_update_skip_probes(tmp_path: Path) -> None:
             str(tmp_path / "data"),
             "--site-dir",
             str(tmp_path / "site"),
+            "--status-file",
+            str(status_out),
+            "--readme-file",
+            str(readme_out),
             "--skip-probes",
         ],
     )
@@ -62,6 +69,8 @@ def test_cli_update_skip_probes(tmp_path: Path) -> None:
     assert "pipeline completed successfully" in result.output
     assert (tmp_path / "data" / "catalog.json").is_file()
     assert (tmp_path / "site" / "index.html").is_file()
+    assert status_out.is_file()
+    assert "Monitored APIs" in readme_out.read_text(encoding="utf-8")
 
 
 def test_cli_digest(tmp_path: Path) -> None:
