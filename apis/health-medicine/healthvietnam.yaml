@@ -1,0 +1,28 @@
+id: healthvietnam
+name: Health Vietnam Medical & Clinical Calculator API
+description: Public read-only OpenAPI and MCP discovery endpoints for 60 browser-private clinical calculators, 52 health quiz methodologies, and 134,700+ Vietnam medical & BHYT facilities (educational reference only, Zero-PHI).
+category: Health & Medicine
+homepage: https://healthvietnam.com
+documentation: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+auth: none
+https: true
+cors: true
+endpoints:
+  - name: OpenAPI Specification
+    path: https://healthvietnam.com/openapi.json
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+  - name: MCP Discovery Manifest
+    path: https://healthvietnam.com/.well-known/mcp.json
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - health
+  - clinical
+  - vietnam
+  - mcp
+  - openapi
+license: CC-BY-4.0 / Fair-Use
+rate_limit: 100 requests/day per IP (20 requests/day for datacenter/VPN/proxy ASNs; HV-Shield)
