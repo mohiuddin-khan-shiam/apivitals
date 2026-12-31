@@ -1,0 +1,21 @@
+id: agent-parts
+name: Agent Parts
+description: Find agent tools by interface and task, with links to publisher documentation and review dates.
+category: Developer Tools
+homepage: https://agentparts.dev/data/explorer/
+documentation: https://agentparts.dev/data/
+auth: none
+https: true
+cors: true
+endpoints:
+  - name: Web search tools with an MCP server
+    path: "https://agentparts.dev/api/v1/tools?category=web-search-apis&interface=MCP%20server&limit=3"
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - developer-tools
+  - ai-agents
+  - mcp
+license: "Custom terms: https://agentparts.dev/data/reuse/"
+rate_limit: 120 requests per minute per IP shared with MCP. Wait 60 seconds on HTTP 429.
