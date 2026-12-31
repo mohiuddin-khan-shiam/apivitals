@@ -1,0 +1,33 @@
+id: korea-public-events
+name: Korea Public Events
+description: Daily-updated list and keyless JSON API of Korean public institution giveaway events with deadlines, verified answers and guides.
+category: Government & Open Data
+homepage: https://maldives7700-commits.github.io/
+documentation: https://maldives7700-commits.github.io/openapi.json
+auth: none
+https: true
+cors: true
+endpoints:
+  - name: Index Manifest
+    path: https://maldives7700-commits.github.io/api/v1/index.json
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+  - name: Events
+    path: https://maldives7700-commits.github.io/api/v1/events.json
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+  - name: Events Closing Within 7 Days
+    path: https://maldives7700-commits.github.io/api/v1/events-closing-7d.json
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - events
+  - government
+  - open-data
+  - korea
+  - giveaways
+license: Open / Unknown
+rate_limit: Open (static JSON on GitHub Pages)
