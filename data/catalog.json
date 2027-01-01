@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-31T10:46:51.365208+00:00",
-  "total_apis": 34,
+  "updated_at": "2027-01-01T10:58:52.179437+00:00",
+  "total_apis": 36,
   "categories": [
     "Books & Literature",
     "Developer Tools",
@@ -129,6 +129,34 @@
       ],
       "license": "MIT",
       "rate_limit": "Polite non-commercial use"
+    },
+    {
+      "id": "agent-parts",
+      "name": "Agent Parts",
+      "description": "Find agent tools by interface and task, with links to publisher documentation and review dates.",
+      "category": "Developer Tools",
+      "homepage": "https://agentparts.dev/data/explorer/",
+      "documentation": "https://agentparts.dev/data/",
+      "auth": "none",
+      "https": true,
+      "cors": true,
+      "endpoints": [
+        {
+          "name": "Web search tools with an MCP server",
+          "path": "https://agentparts.dev/api/v1/tools?category=web-search-apis&interface=MCP%20server&limit=3",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        }
+      ],
+      "tags": [
+        "developer-tools",
+        "ai-agents",
+        "mcp"
+      ],
+      "license": "Custom terms: https://agentparts.dev/data/reuse/",
+      "rate_limit": "120 requests per minute per IP shared with MCP. Wait 60 seconds on HTTP 429."
     },
     {
       "id": "github-zen",
@@ -695,6 +723,52 @@
       ],
       "license": "Public Domain",
       "rate_limit": "Polite non-commercial use"
+    },
+    {
+      "id": "korea-public-events",
+      "name": "Korea Public Events",
+      "description": "Daily-updated list and keyless JSON API of Korean public institution giveaway events with deadlines, verified answers and guides.",
+      "category": "Government & Open Data",
+      "homepage": "https://maldives7700-commits.github.io/",
+      "documentation": "https://maldives7700-commits.github.io/openapi.json",
+      "auth": "none",
+      "https": true,
+      "cors": true,
+      "endpoints": [
+        {
+          "name": "Index Manifest",
+          "path": "https://maldives7700-commits.github.io/api/v1/index.json",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        },
+        {
+          "name": "Events",
+          "path": "https://maldives7700-commits.github.io/api/v1/events.json",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        },
+        {
+          "name": "Events Closing Within 7 Days",
+          "path": "https://maldives7700-commits.github.io/api/v1/events-closing-7d.json",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        }
+      ],
+      "tags": [
+        "events",
+        "government",
+        "open-data",
+        "korea",
+        "giveaways"
+      ],
+      "license": "Open / Unknown",
+      "rate_limit": "Open (static JSON on GitHub Pages)"
     },
     {
       "id": "us-census",
